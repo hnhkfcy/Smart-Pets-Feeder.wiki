@@ -4,4 +4,4 @@ We are students majoring in electronic engineering and computer systems engineer
 
 Our prerelease v1.0 is now available! 🥳
 
-Full instructions on how to build and run it can be found in the build manual in our sidebar ➡️
+Full instructions on how to build and run it can be found in the build manual in our content ➡️
