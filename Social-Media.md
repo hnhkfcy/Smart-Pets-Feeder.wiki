@@ -1,4 +1,4 @@
-Follow us on social media for the latest developments! Looking forward to get in touch with you guys!
+Follow us on social media for the latest developments and watch our videos! Looking forward to get in touch with you guys!
 
 * [Twitter](https://twitter.com/jianzha47918304) 
 
