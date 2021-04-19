@@ -1,3 +1,16 @@
+## Components
+
+The full BOM is given below:
+
+* 10 x planks (10cm x 20cm): £3.29 - ebay
+* 2 x round planks (5cm diameter): £0.50 - ebay
+* 1 x paper tube (Inner diameter 5cm): £0.38 - ebay
+* 2 x HX711: £17.98 - ebay
+* 2 x TAL220B: £21.90 - ebay
+* 1 x Uln2003: £1.99 - amazon
+* 1 x Step Motor: £3.99 - amazon
+* 1 x Usb Camera: £29 - thepihut
+* 1 x RaspberryPi 4B:  £45 - rs-online
 
 ## Mechanical Build
 
@@ -7,27 +20,21 @@ This project aims to produce a low-cost automated pet feeding system for busy wo
 
 *  [3D-printing](https://www.shapeways.com/business/3d-printing-services/?adgroup_id=120027049116&campaign_id=12607958069&gclid=Cj0KCQjwmcWDBhCOARIsALgJ2QcwmNZffgddThWcYH-9hcUdpckWtVPzAW5nqObyYgK9VBfsR2Dp1cQaAvbLEALw_wcB&target_id=kwd-685410368&utm_campaign=UK_3D-printing_Desktop_Exact&utm_content=509104377827&utm_medium=3D-printing&utm_source=adwords&utm_term=3d%20printing%20service)
 *  [Model Building Kit Tools](https://www.amazon.co.uk/Gundam-Building-Assemble-Repairing-Fixing/dp/B08DV1RQZF/ref=sr_1_1_sspa?dchild=1&keywords=Model+building+diy+tools&qid=1618822877&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzNFI0V1pUR1I5SFYyJmVuY3J5cHRlZElkPUEwMzI5MjY0TDFNWlNTSEQzMDBIJmVuY3J5cHRlZEFkSWQ9QTA1MjAyOTYxREhYSlEyRFVYSktFJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==)
-* [Plank](https://www.amazon.co.uk/Clas-Ohlson-Whitewood-Warp-Resistant-Edge-Laminated/dp/B08B1R1Y3P/ref=asc_df_B08B1R1Y3P/?tag=googshopuk-21&linkCode=df0&hvadid=447163472133&hvpos=&hvnetw=g&hvrand=13141452539728557175&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9046551&hvtargid=pla-925355368073&psc=1&tag=&ref=&adgrpid=105563454404&hvpone=&hvptwo=&hvadid=447163472133&hvpos=&hvnetw=g&hvrand=13141452539728557175&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9046551&hvtargid=pla-925355368073)
+* [Planks](https://www.amazon.co.uk/Clas-Ohlson-Whitewood-Warp-Resistant-Edge-Laminated/dp/B08B1R1Y3P/ref=asc_df_B08B1R1Y3P/?tag=googshopuk-21&linkCode=df0&hvadid=447163472133&hvpos=&hvnetw=g&hvrand=13141452539728557175&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9046551&hvtargid=pla-925355368073&psc=1&tag=&ref=&adgrpid=105563454404&hvpone=&hvptwo=&hvadid=447163472133&hvpos=&hvnetw=g&hvrand=13141452539728557175&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9046551&hvtargid=pla-925355368073)
 * [Paper tubes](https://www.amazon.co.uk/Craft-Rolls-24-Pack-Cardboard-Crafts/dp/B07C1FY1B2/ref=sr_1_4_sspa?dchild=1&keywords=paper+tubes&qid=1618822605&sr=8-4-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyV1RUWjMzSVVUVkE3JmVuY3J5cHRlZElkPUEwODk2MzcyMkZWRTlaWlNXOTNZRiZlbmNyeXB0ZWRBZElkPUEwNDE3ODAyM0lLQlFaTEQzODY1UiZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=)
 
-![Images](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/plank.png)
 
-## Components
-
-The full mechanical BOM is given below:
-
-### Frame
-
-
-### 
-
-### 2
-
-### 3
 
 ## Build
 
+1.Cut the planks into fitting size (1x 10cm x 10cm, 5 x 10cm x 11cm, 4 x 10cm x 20cm)
+2.Tilt and cut the paper tube vertically so that it can rest on the plank to form an exit downwards. Cut a hole of the right size in one of the 10cmx11cm boards.Glue them together with glue.Use the tool to make a trapezoidal opening in the two round planks.
+![Images](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/plankcombine.png)
+3.Glue the planks to form a box and a support part under the box. Make one round plank fixed to the exit of the tube. The other one with the 3d printed part and the motor forms the switch and then use the remaining material to make a support frame for the switch.
+![Images](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/switch.png)
 
+
+Now you have built the mechanical structure, let's move on to the Electronic build!
 
 
 ## Electronic build
