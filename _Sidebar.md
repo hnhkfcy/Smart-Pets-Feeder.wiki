@@ -2,8 +2,10 @@
 ### GettingStarted
 * >[Build Guide](https://github.com/hnhkfcy/Smart-Pets-Feeder/wiki/Build-Guide)
 * >[User Guide](https://github.com/hnhkfcy/Smart-Pets-Feeder/wiki/User-Guide)
-* >[User Story](https://github.com/hnhkfcy/Smart-Pets-Feeder/wiki/User-Story)
 
+### Performance
+* >[User Story](https://github.com/hnhkfcy/Smart-Pets-Feeder/wiki/User-Story)
+* >[Realtime Performance](https://github.com/hnhkfcy/Smart-Pets-Feeder/wiki/Realtime-Performance)
 
 ### Communication
 * >[Submit an issue](https://github.com/hnhkfcy/Smart-Pets-Feeder/issues/new)
