@@ -5,9 +5,9 @@ This project aims to produce a low-cost automated pet feeding system for busy wo
 
 This project was designed using modular philosophy that is pervasive throughout team roles, task management, code structure, electronics and more.
 
-### Software, Model construction and GitHub: Jiaxun Hong
-### 3D printing, Social Media and GitHub: Chaoyan Fan
-### Software, Hardware Schematic and GitHub: Jian Zhao
+### Jiaxun Hong: Software, Model construction and GitHub.
+### Chaoyan Fan: 3D printing, Social Media and GitHub.
+### Jian Zhao: Software, Hardware Schematic and GitHub.
 
 ## Kanban
 
