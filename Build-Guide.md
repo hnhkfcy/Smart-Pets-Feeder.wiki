@@ -27,11 +27,15 @@ This project aims to produce a low-cost automated pet feeding system for busy wo
 
 ## Build
 
-1.Cut the planks into fitting size (1x 10cm x 10cm, 5 x 10cm x 11cm, 4 x 10cm x 20cm)
+1.Cut the planks into fitting size (1x 10cm x 10cm, 5 x 10cm x 11cm, 4 x 10cm x 20cm).
+
 2.Tilt and cut the paper tube vertically so that it can rest on the plank to form an exit downwards. Cut a hole of the right size in one of the 10cmx11cm boards.Glue them together with glue.Use the tool to make a trapezoidal opening in the two round planks.
-![Images](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/plankcombine.png)
+
+![Schematic](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/plankcombine.png)
+
 3.Glue the planks to form a box and a support part under the box. Make one round plank fixed to the exit of the tube. The other one with the 3d printed part and the motor forms the switch and then use the remaining material to make a support frame for the switch.
-![Images](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/switch.png)
+
+![Schematic](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/switch.png)
 
 
 Now you have built the mechanical structure, let's move on to the Electronic build!
