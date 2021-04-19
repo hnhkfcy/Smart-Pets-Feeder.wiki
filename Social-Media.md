@@ -8,7 +8,7 @@ Follow us on social media for the latest developments and watch our videos! Look
 
 Or you can contact us directly through email
 
-* Jiaxun Hong -2538979h@student.gla.ac.uk
+* [Jiaxun Hong](https://github.com/JiaxunHong?tab=repositories)  -  2538979h@student.gla.ac.uk
 
 * JianZhao - 2542679Z@student.gla.ac.uk
 
