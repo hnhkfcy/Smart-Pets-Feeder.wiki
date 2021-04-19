@@ -1,5 +1,5 @@
-* [Home](https://github.com/hnhkfcy/Smart-Pets-Feeder/wiki)
 #### GettingStarted
+* [Home](https://github.com/hnhkfcy/Smart-Pets-Feeder/wiki)
 * [Build Guide](https://github.com/hnhkfcy/Smart-Pets-Feeder/wiki/Build-Guide)
 * [User Guide](https://github.com/hnhkfcy/Smart-Pets-Feeder/wiki/User-Guide)
 
