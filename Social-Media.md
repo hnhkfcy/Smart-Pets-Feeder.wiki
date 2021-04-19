@@ -1,5 +1,6 @@
-Wiki: https://github.com/hnhkfcy/Smart-Pets-Feeder/wiki
 
-Youtube:  https://www.youtube.com/watch?v=cMlTJh96JMU
+* [Twitter](https://twitter.com/jianzha47918304) 
 
-Bilibili: 
+* [Youtube](https://www.youtube.com/watch?v=cMlTJh96JMU) 
+
+* [Instagram](https://www.instagram.com/glasgowteam15/) 
