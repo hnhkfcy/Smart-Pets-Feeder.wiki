@@ -57,12 +57,12 @@ The full BOM is given below:
 
 1.Install the sensor in the appropriate place on the model by referring to the diagram below.
 
-<div align=center><img width="800" height="800" src="https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Schematics/Rough_drawing.png"/>
+<div align=center><img width="570" height="600" src="https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Schematics/Rough_drawing.png"/>
 
 <div align=left>2.Connect the sensor, ADC and gpio according to the diagram below.
 
 <div align=center>
-<img width="900" height="800" src="https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Schematics/GPIO_Connections.png"/>
+<img width="700" height="700" src="https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Schematics/GPIO_Connections.png"/>
 
 
 <div align=left>Finished! Now you can try to test every unit of the system or run the whole project!
