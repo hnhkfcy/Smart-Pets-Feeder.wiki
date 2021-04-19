@@ -46,7 +46,7 @@ Now you have built the mechanical structure, let's move on to the Electronic bui
 ## Electronic build
 
 ## You will need:
-*  [TAL220B](https://www.sparkfun.com/products/14729)
+* [TAL220B](https://www.sparkfun.com/products/14729)
 * [HX711](https://www.amazon.co.uk/Weighting-Half-bridge-Amplifier-Bathroom-Arduino/dp/B07FMN1DBN/ref=sr_1_1_sspa?adgrpid=52942215837&dchild=1&gclid=Cj0KCQjwmcWDBhCOARIsALgJ2QdWy6OXk4GOaqIlU1PSPwmuxa_hkNtX2Z8Hue4HIUpGyRnexFG7HVsaAi6dEALw_wcB&hvadid=259046162843&hvdev=c&hvlocphy=9046551&hvnetw=g&hvqmt=e&hvrand=16638470403446013995&hvtargid=kwd-327727690284&hydadcr=22925_1807003&keywords=hx711&qid=1618090787&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyT1U3VjUwOVUxSlRJJmVuY3J5cHRlZElkPUEwNDk3MjY2MlpNRzRMVFRIVE9XMiZlbmNyeXB0ZWRBZElkPUEwNzgyMjM1MTNDMVNDV0ZBOTE4TiZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=)
 * [Uln2003](https://www.amazon.co.uk/HALJIA-4-Phase-Stepper-ULN2003-Arduino/dp/B01DM8N9HW/ref=sr_1_3?dchild=1&keywords=uln2003&qid=1618822358&s=electronics&sr=1-3)
 * [RaspiberryPi-4b](https://uk.rs-online.com/web/p/raspberry-pi/1822096/?gclid=Cj0KCQjwmcWDBhCOARIsALgJ2Qd6O_jaYRwutcGjO6Z8gKUe2f2h8pY3Nm23oHlLHghdNgyNjcCPtfkaAu29EALw_wcB&gclsrc=aw.ds)
