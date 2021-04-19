@@ -5,11 +5,11 @@ This project aims to produce a low-cost automated pet feeding system for busy wo
 
 Traditionally the optimum way of organising and completing projects is to assign dedicated roles to each individual that have little overlap. This reduces overhead in task management organisation and also allows users to specialise in their domain segregating and minimising amount of knowledge and skills that others. This project was designed using modular philosophy that is pervasive throughout team roles, task management, code structure, electronics and more.
 
-### 1
+### Jiaxun Hong -2538979h@student.gla.ac.uk
 
-### 2
+### JianZhao - 2542679Z@student.gla.ac.uk
 
-### 3
+### Chaoyan Fan -2595750F@student.gla.ac.uk
 
 ## Kanban
 
