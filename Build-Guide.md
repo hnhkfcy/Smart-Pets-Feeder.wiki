@@ -34,11 +34,11 @@ The full BOM is given below:
 
 2.Tilt and cut the paper tube vertically so that it can rest on the plank to form an exit downwards. Cut a hole of the right size in one of the 10cmx11cm boards.Glue them together with glue.Use the tool to make a trapezoidal opening in the two round planks.
 
-![Images](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/plankcombine.png)
+ ![Images](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/plankcombine.png)
 
 3.Glue the planks to form a box and a support part under the box. Make one round plank fixed to the exit of the tube. The other one with the 3d printed part and the motor forms the switch and then use the remaining material to make a support frame for the switch.
 
-![Images](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/switch.png)
+ ![Images](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/switch.png)
 
 Now you have built the mechanical structure, let's move on to the Electronic build!
 
@@ -55,8 +55,8 @@ Now you have built the mechanical structure, let's move on to the Electronic bui
 ## Build
 
 1.Install the sensor in the appropriate place on the model by referring to the diagram below.
-![Schematic](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Schematics/Rough_drawing.png)
+ ![Schematic](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Schematics/Rough_drawing.png)
 2.Connect the sensor, ADC and gpio according to the diagram below.
-![Schematic](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Schematics/GPIO_Connections.png)
+ ![Schematic](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Schematics/GPIO_Connections.png)
 
 Finished! Now you can try to test every unit of the system or run the whole project!
