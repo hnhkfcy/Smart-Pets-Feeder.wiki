@@ -7,14 +7,14 @@ The full BOM is given below:
 * 10 x planks (10cm x 20cm): £3.29 - ebay
 * 2 x round planks (5cm diameter): £0.50 - ebay
 * 1 x paper tube (Inner diameter 5cm): £0.38 - ebay
-* 2 x HX711: £17.98 - ebay
-* 2 x TAL220B: £21.90 - ebay
+* 2 x HX711: £9.98 - ebay
+* 2 x TAL220B: £11.90 - ebay
 * 1 x Uln2003: £1.99 - amazon
 * 1 x Step Motor: £3.99 - amazon
 * 1 x Usb Camera: £29 - thepihut
 * 1 x RaspberryPi 4B:  £45 - rs-online
 
-### Grand total cost: £124.03
+### Grand total cost: £106.03
 
 ## Mechanical Build
 
