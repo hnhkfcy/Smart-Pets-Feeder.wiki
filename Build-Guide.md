@@ -1,3 +1,5 @@
+This page aims to help you get your first the automatic pet feeder. If you have any suggestions or comments on  this project, feel free to leave a comment or contact us directly!
+
 ## Components
 
 The full BOM is given below:
@@ -12,9 +14,10 @@ The full BOM is given below:
 * 1 x Usb Camera: £29 - thepihut
 * 1 x RaspberryPi 4B:  £45 - rs-online
 
+###Grand total cost: £124.03
+
 ## Mechanical Build
 
-This project aims to produce a low-cost automated pet feeding system for busy working consumers.
 
 ## You will need:
 
@@ -31,12 +34,11 @@ This project aims to produce a low-cost automated pet feeding system for busy wo
 
 2.Tilt and cut the paper tube vertically so that it can rest on the plank to form an exit downwards. Cut a hole of the right size in one of the 10cmx11cm boards.Glue them together with glue.Use the tool to make a trapezoidal opening in the two round planks.
 
-![Schematic](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/plankcombine.png)
+![Images](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/plankcombine.png)
 
 3.Glue the planks to form a box and a support part under the box. Make one round plank fixed to the exit of the tube. The other one with the 3d printed part and the motor forms the switch and then use the remaining material to make a support frame for the switch.
 
-![Schematic](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/switch.png)
-
+![Images](https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Images/switch.png)
 
 Now you have built the mechanical structure, let's move on to the Electronic build!
 
