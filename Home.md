@@ -8,4 +8,5 @@ We are students majoring in electronic engineering and computer systems engineer
 
 Our prerelease v1.0 is now available! 🥳
 
-Full instructions on how to build and run it can be found in the build manual in our content ➡️
+## How to get started
+Our GitHub page includes all the design files you will need to build your own system. For our full assembly guide you can also follow our Instructables guide here ➡️
