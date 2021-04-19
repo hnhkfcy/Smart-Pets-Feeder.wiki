@@ -6,10 +6,10 @@ Follow us on social media for the latest developments and watch our videos! Look
 
 * [Instagram](https://www.instagram.com/glasgowteam15/) 
 
-Or you can contact us directly through email
+Or you can contact us directly through github and email!
 
-* [Jiaxun Hong](https://github.com/JiaxunHong?tab=repositories)  -  2538979h@student.gla.ac.uk
+* [Jiaxun Hong](https://github.com/JiaxunHong?tab=repositories)   -   2538979h@student.gla.ac.uk
 
-* JianZhao - 2542679Z@student.gla.ac.uk
+* [JianZhao](https://github.com/zj736893657) - 2542679Z@student.gla.ac.uk
 
-* Chaoyan Fan -2595750F@student.gla.ac.uk
+* [Chaoyan Fan](https://github.com/hnhkfcy)   -  2595750F@student.gla.ac.uk
