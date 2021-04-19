@@ -1,7 +1,13 @@
- <a href="https://github.com/hnhkfcy/Smart-Pets-Feeder">
+<!-- PROJECT LOGO -->
+<br />
+<p align="center">
+  <a href="https://github.com/hnhkfcy/Smart-Pets-Feeder">
     <img src="Docs/GIF_Animation.gif" alt="SmartPetFeederGif" width="400" height="300">
   </a>
 
+  <h3 align="center">Smart Pet Feeder</h3>
+
+  <p align="left">
 Welcome to the Smart-Pets-Feeder wiki!
 
 We are students majoring in electronic engineering and computer systems engineering at the University of Glasgow. This project is the course design of our real-time embedded system. In this course, we are the team 15.  We find that when pets-owners leave home for a long time, feeding pets is a big problem. Too much or too little food at one time can lead pets unhealthily . Therefore, we study the problem and develop a device to help the pet owners feed the pets automatically. The device can automatically release pet food and describe the amount of food eaten by pets. The camera can display the status of pets in real time at the terminal. 
