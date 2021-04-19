@@ -96,3 +96,5 @@ Please follow these necessary steps:
     `./src/feed`
 
 Now you should see the project running well! Enjoy yourself!
+
+<div align=center> <img width="400" height="300" src="https://github.com/hnhkfcy/Smart-Pets-Feeder/blob/master/Docs/GIF_Animation.gif"/>
