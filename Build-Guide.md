@@ -1,4 +1,4 @@
-This page aims to help you get your first the automatic pet feeder. If you have any suggestions or comments on  this project, feel free to leave a comment or contact us directly!
+This page aims to help you get your first automatic pet feeder. If you have any suggestions or comments on this project, feel free to leave a comment or contact us directly!
 
 ## Components
 
@@ -14,7 +14,7 @@ The full BOM is given below:
 * 1 x Usb Camera: £29 - thepihut
 * 1 x RaspberryPi 4B:  £45 - rs-online
 
-###Grand total cost: £124.03
+### Grand total cost: £124.03
 
 ## Mechanical Build
 
